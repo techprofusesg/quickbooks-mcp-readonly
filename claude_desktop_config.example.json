@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "quickbooks": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/quickbooks-mcp-readonly/dist/index.js"
+      ],
+      "env": {
+        "QBO_ACCESS_TOKEN": "your-access-token",
+        "QBO_REALM_ID": "your-company-id",
+        "QBO_ENVIRONMENT": "production"
+      }
+    }
+  }
+}
